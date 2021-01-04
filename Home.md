@@ -1,1 +1,1 @@
-Welcome to the manishcosmos wiki!
+Welcome to the test wiki!
